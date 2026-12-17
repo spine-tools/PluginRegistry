@@ -16,6 +16,11 @@
       "name": "ReduceModel",
       "version": "0.1.0",
       "url": "https://spine-tools.github.io/ReduceModelPlugin/plugin.json"
+    },
+    {
+      "name": "Sensitivity Scenarios",
+      "version": "0.1.0",
+      "url": "https://spine-tools.github.io/Sensitivity-Scenarios/plugin.json"
     }
   ]
 }
